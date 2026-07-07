@@ -1,0 +1,4 @@
+.vercel
+.npm-cache
+.vercel-cli-data
+.vercel-cli-local

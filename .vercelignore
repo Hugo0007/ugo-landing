@@ -1,0 +1,6 @@
+.vercel
+.vercel-cli-data
+.vercel-cli-local
+.npm-cache
+.gitignore
+README.md
